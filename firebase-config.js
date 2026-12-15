@@ -1,10 +1,8 @@
-// Pega aquí la configuración de tu app web de Firebase (Configuración del proyecto › Tus apps › SDK).
-// Mientras esté vacío, la app funciona igual pero guarda los datos solo en cada aparato.
 window.FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyBUlWH6WETq3BR4fxZQC6nJ8DgosilTbtc",
+  authDomain: "smartfinance1985-9b65b.firebaseapp.com",
+  projectId: "smartfinance1985-9b65b",
+  storageBucket: "smartfinance1985-9b65b.firebasestorage.app",
+  messagingSenderId: "524643743306",
+  appId: "1:524643743306:web:b95e64e03605fda72758b3"
 };
