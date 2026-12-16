@@ -1,5 +1,5 @@
 // Sube VERSION en CADA publicación (ejemplo: 'v2-2026-12-15a') para que los aparatos descarguen lo nuevo.
-const VERSION='v1-2026-12-14a';
+const VERSION='v2-2026-12-16a';
 const SHELL=['./','./index.html','./chart.umd.js','./firebase-config.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./icons/favicon-32.png'];
 const LIBS=['fonts.googleapis.com','fonts.gstatic.com','www.gstatic.com'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
